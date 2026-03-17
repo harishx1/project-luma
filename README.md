@@ -105,6 +105,5 @@ Neurodiverse individuals often face significant challenges in traditional learni
 
 ---
 
-**⚠️ IMPORTANT: This project is protected by copyright. Unauthorized use, reproduction, or distribution is strictly prohibited.**
 
 </div>
