@@ -86,29 +86,6 @@ Neurodiverse individuals often face significant challenges in traditional learni
 
 ---
 
-## ⚠️ **Copyright & Usage Restrictions**
-
-### **© 2025 Luma Project. All Rights Reserved.**
-
-This project is protected under copyright law. All intellectual property rights including but not limited to source code, design, documentation, and concept are exclusively owned by the development team.
-
-### **❌ Strictly Prohibited:**
-- Commercial use of any kind
-- Redistribution or republication
-- Modification or creation of derivative works
-- Use in other projects, hackathons, or competitions
-- Copying, forking, or cloning the codebase
-- Any form of reproduction without explicit written permission
-
-### **✅ Permitted (with attribution):**
-- Educational viewing for learning purposes
-- Research references with proper citation
-- Personal study (code viewing only)
-
-**For permissions or inquiries, please contact the development team directly.**
-
----
-
 ## 🔮 **Future Roadmap**
 
 - [ ] Mobile application development
